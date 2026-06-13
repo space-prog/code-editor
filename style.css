@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrap {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+body {
+    padding: 10px;
+    background: #ccccdc;
+}
+
+.wrap textarea {
+    display: block;
+    font-family: sans-serif;
+    outline: none;
+    width: 100%;
+    height: 300px;
+    border: 1px solid #000;
+    resize: none;
+}
+
+.wrap textarea:focus {
+    border-color: #fd8300;
+}
+
+.d1, .d2, .d3 {
+    width: 31vw;
+}
+
+#out {
+    display: block;
+    width: 100%;
+    height: 300px;
+    border: 1px solid #000;
+    background-color: #fff;
+}
+
+.cat {
+    display: block;
+    padding: 10px 15px;
+    border: 1px solid #000;
+    text-align: center;
+    font-family: sans-serif;
+    border-bottom: transparent;
+    background-color: #fff;
+    width: 100%;
+}
